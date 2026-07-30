@@ -1,0 +1,25 @@
+#matematical operations in series
+import pandas as pd
+s=pd.Series([1,2,3,4,5])
+print("To multiply all values in a series by 2")
+print("-------")
+print(s*2)
+print("To find the square of all values in series")
+print(s**2)
+print("--------")
+print("To print all the values in a series that are greater than 2")
+print(s[s>2])
+
+#ex:2
+s1=pd.Series([1,2,3,4,5],index=['a','b','c','d','e'])
+s2=pd.Series([10,20,30,40,50],index=['a','b','c','d','e'])
+s3=pd.Series([5,14,23,32],index=['a','b','c','d'])
+print("To add Series1 & Series2")
+print("---------")
+print(s1+s2)
+print("TO add Series2 & Series3")
+print("----------")
+print(s2+s3)
+print("To add series2 & series3 and filled non matching index with 0")
+print("-------")
+print(s2.add(s3,fill_value=0))
